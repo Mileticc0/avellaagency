@@ -46,7 +46,7 @@
       sent: "Hvala, upit je stigao. Javljamo se u roku od 24h.",
       sendFail: "Slanje nije uspelo. Pišite nam na WhatsApp ili na avellagency@gmail.com.",
       offline: "Niste povezani na internet. Kad se veza vrati, pokušajte ponovo ili nam pišite na WhatsApp.",
-      limit: "Za danas je to limit razgovora. Pišite nam na WhatsApp +382 68 485 267.",
+      limit: "Za danas je to limit razgovora. Pišite nam na WhatsApp +381 65 394 3143.",
       loadFail: "Trenutno ne mogu da učitam odgovore. Pišite nam na WhatsApp ili na avellagency@gmail.com.",
       recPick: "Preporučujem paket {n}: {p} € + {m} €/mes. {f} Sve stavke: uporedi.html",
       recAsk: "Za više od 500 proizvoda najbolje je da Vam Mihajlo kaže direktno.",
@@ -71,7 +71,7 @@
       sent: "Thank you, your inquiry has arrived. We'll get back to you within 24h.",
       sendFail: "Sending failed. Message us on WhatsApp or at avellagency@gmail.com.",
       offline: "You're offline. Try again when you're back online, or message us on WhatsApp.",
-      limit: "That's the chat limit for today. Message us on WhatsApp at +382 68 485 267.",
+      limit: "That's the chat limit for today. Message us on WhatsApp at +381 65 394 3143.",
       loadFail: "I can't load answers right now. Message us on WhatsApp or at avellagency@gmail.com.",
       recPick: "I recommend {n}: €{p} + €{m}/mo. {f} Full list: uporedi.html",
       recAsk: "For more than 500 products, Mihajlo is the best person to tell you directly.",
@@ -115,7 +115,7 @@
   function fill(s, o) { return s.replace(/\{(\w+)\}/g, function (_, k) { return o[k] != null ? o[k] : ""; }); }
   function track(name, p) { try { if (typeof window.gtag === "function") window.gtag("event", name, p || {}); } catch (e) {} }
   function aiOn() { return !!WORKER_URL && !aiDown; }
-  function waHref() { return "https://wa.me/38268485267?text=" + encodeURIComponent(t("waText")); }
+  function waHref() { return "https://wa.me/381653943143?text=" + encodeURIComponent(t("waText")); }
 
   /* ---------------- pokretanje (posle load, ne usporava sajt) ---------------- */
   function boot() {
